@@ -1,6 +1,7 @@
 +++
 title = "Circolare 2026-2027"
 date = 2026-10-07
+
 [taxonomies]
 edizioni = ["2026-2027"]
 +++
@@ -44,11 +45,9 @@ Si auspica pertanto che, dopo le costanti e brillanti affermazioni delle precede
   In caso di problemi, potete aprire una *richiesta di assistenza* dalla [sezione “aiuto”](https://olimpiadi-scientifiche.it/help) del sito.  
 * Una volta che la scuola sarà iscritta, anche gli studenti di quella scuola potranno iscriversi alla competizione tramite lo stesso portale. Le iscrizioni degli studenti sono soggette ad approvazione del referente scolastico che controllerà il consenso dei genitori degli studenti di età inferiore a 14 anni. L’iscrizione degli studenti si chiuderà **giovedì 14 gennaio 2027** alle ore 23:59, e non sarà obbligatoria per partecipare alla fase scolastica, mentre sarà obbligatoria per partecipare alla fase territoriale.  
 * Gli studenti di scuole che non intendono iscriversi possono contattare l’organizzazione per cercare l’appoggio di una scuola esterna che li ospiti per le gare, registrandosi a nome di questa scuola.  
-* I testi di tutte le gare saranno disponibili sia in **italiano** che in **inglese**, per la massima accessibilità.  
-* Organizzare le Olimpiadi di Informatica richiede numerose risorse, sia in termini di persone che economici. Se ritenete importante offrire ai ragazzi la possibilità di partecipare a questo evento, e per dare sostegno allo svolgimento delle nostre attività, vi invitiamo—se ne avete la possibilità—a elargire un contributo **libero e facoltativo**, con importo consigliato di 80€, tramite bonifico a:  
-  	*Destinatario:* Associazione Nazionale Programmazione Competitiva APS  
-  	*IBAN:* IT69S0623033130000047146755		*BIC*: CRPPIT2P338  
-  	*Causale:* Contributo per lo svolgimento delle OII da \<codice scuola o nome persona\>  
+* I testi di tutte le gare saranno disponibili sia in **italiano** che in **inglese**, per la massima accessibilità.
+* Organizzare le Olimpiadi di Informatica richiede numerose risorse, sia in termini di persone che economici. Se ritenete importante offrire ai ragazzi la possibilità di partecipare a questo evento, e per dare sostegno allo svolgimento delle nostre attività, vi invitiamo—se ne avete la possibilità—a elargire un contributo **libero e facoltativo**, con importo consigliato di 80€, alla _Associazione Nazionale Programmazione Competitiva APS_. Trovate tutte le indicazioni e i documenti necessari al link:  
+  <https://anpc.it/scuole>  
   **Il contributo è libero e facoltativo e non farlo non preclude la partecipazione né ha alcun effetto negativo sul regolare svolgimento dell’iniziativa nella vostra scuola.**
 
 **2\. Preparazione alla fase scolastica**
