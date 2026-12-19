@@ -1,6 +1,6 @@
 +++
 title = "Selezione scolastica 2026-2027"
-date = "{{now}}"
+date = 2026-12-21T14:00:00.000Z
 description = "selezione scolastica 2026 2027"
 
 [taxonomies]
