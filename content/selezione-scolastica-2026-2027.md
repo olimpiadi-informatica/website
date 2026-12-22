@@ -15,9 +15,12 @@ La Selezione Scolastica della XXVII edizione delle OII si è svolta nei giorni 1
 
 La prova consiste, come sempre, nella risoluzione di esercizi di carattere logico-algoritmico e di programmazione. I problemi di programmazione sono proposti in pseudocodice e come programmi a blocchi.
 
-Hanno partecipato alla gara 19785 studenti da 649 scuole, di cui 2073 studenti di prima, 2919 di seconda, 7950 di terza e 6705 di quarta. I punteggi medi e mediani sono stati di 49.2 e 48, e ci sono stati 158 punteggi massimi 100/100. Ulteriori statistiche sono disponibili [
-qui](/results/2026_statistiche_scolastica.pdf). L'elenco dei partecipanti e dei loro punteggi è disponibile [qui](/results/2026_scolastica_risultati.xlsx).
+Hanno partecipato alla gara 19785 studenti da 649 scuole, di cui 2073 studenti di prima, 2919 di seconda, 7950 di terza e 6705 di quarta. In 1915 hanno svolto la prova su carta, mentre in 17870 l'hanno svolta online. L'insegnante con più studenti partecipanti è stato Davide Arcari dell'IIS Giovanni Falcone di Asola (MNIS00800P), con 386 studenti.
 
+I punteggi medi e mediani sono stati di 49.2 e 48, e ci sono stati 158 punteggi massimi 100/100.
+L'insegnante con più studenti a punteggio massimo è stato Christian Lauro dell'IIS M. Guerrisi-V. Gerace di Cittanova (RCIS039007) con 13 studenti a punteggio massimo.
+
+Ulteriori statistiche sono disponibili [qui](/results/2027_statistiche_scolastica.pdf); mentre l'elenco dei partecipanti e dei loro punteggi è disponibile [qui](/results/2027_scolastica_risultati.xlsx).
 È possibile consultare i quesiti e le soluzioni della gara scolastica al link <https://training.olinfo.it/scolastiche>.
 
 ### Criteri di ammissione alla Selezione Territoriale in programma martedì 13 aprile 2027
@@ -34,6 +37,6 @@ Per gli altri studenti, sono state definite le seguenti soglie di punteggio per 
 
 La quota minima è stata calcolata come pari a 1 posizione per ogni 20 studenti (anche non eleggibili) che hanno partecipato alla selezione scolastica ottenendo un punteggio superiore alla prova in bianco, arrotondato all'intero più vicino. Inoltre, è stata fissata una quota massima di **25 studenti** ammessi da una singola scuola.
 
-L'elenco dei 2161 studenti risultanti dai criteri sopra è disponibile a partire da [qui](/results/2026_scolastica_risultati.xlsx), selezionando gli studenti con la colonna "Qualificato" a "SI".
+L'elenco dei 2161 studenti risultanti dai criteri sopra è disponibile a partire da [qui](/results/2027_scolastica_risultati.xlsx), selezionando gli studenti con la colonna "Qualificato" a "SI".
 
 I 2195 studenti indicati sopra sono quindi invitati ad iscriversi entro il 14 gennaio per partecipare all'allenamento pre-territoriale, e saranno poi effettivamente ammessi alle territoriali a patto di ottenere un minimo di **50 punti** nell'allenamento. Questo allenamento sarà disponibile on-line **dal 18 gennaio al 23 febbraio** 2027.
