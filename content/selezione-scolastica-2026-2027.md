@@ -37,6 +37,4 @@ Per gli altri studenti, sono state definite le seguenti soglie di punteggio per 
 
 La quota minima è stata calcolata come pari a 1 posizione per ogni 20 studenti (anche non eleggibili) che hanno partecipato alla selezione scolastica ottenendo un punteggio superiore alla prova in bianco, arrotondato all'intero più vicino. Inoltre, è stata fissata una quota massima di **25 studenti** ammessi da una singola scuola.
 
-L'elenco dei 2096 studenti risultanti dai criteri sopra è disponibile a partire da [qui](/results/2027_scolastica_risultati.xlsx), selezionando gli studenti con la colonna "Qualificato" a "SI".
-
-Aggiungendo gli ammessi di diritto, i 2130 studenti selezionati sono quindi invitati ad iscriversi entro il 14 gennaio per partecipare all'allenamento pre-territoriale, e saranno poi effettivamente ammessi alle territoriali a patto di ottenere un minimo di **50 punti** nell'allenamento. Questo allenamento sarà disponibile on-line **dal 18 gennaio al 23 febbraio** 2027.
+Aggiungendo gli ammessi di diritto, gli studenti selezionati sono quindi invitati ad iscriversi entro il 14 gennaio per partecipare all'allenamento pre-territoriale, e saranno poi effettivamente ammessi alle territoriali a patto di ottenere un minimo di **50 punti** nell'allenamento. Questo allenamento sarà disponibile on-line **dal 18 gennaio al 23 febbraio** 2027. L'elenco degli studenti risultanti dai criteri sopra sarà disponibile dopo la chiusura delle iscrizioni.
