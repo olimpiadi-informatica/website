@@ -20,7 +20,7 @@ Hanno partecipato alla gara 19741 studenti da 649 scuole, di cui 2069 studenti d
 I punteggi medi e mediani sono stati di 49.2 e 48, e ci sono stati 146 punteggi massimi 100/100.
 Gli insegnanti con più studenti a punteggio massimo sono stati Gionata Massi dell'IIS L. Di Savoia - G. Benincasa di Ancona (ANIS01200G) e Gianluca Morganti del LS G. Galilei di Ancona (ANPS03000E) con 5 studenti a punteggio massimo.
 
-Ulteriori statistiche sono disponibili [qui](/results/2027_statistiche_scolastica.pdf); mentre l'elenco dei partecipanti e dei loro punteggi è disponibile [qui](/results/2027_scolastica_risultati.xlsx).
+Ulteriori statistiche sono disponibili [qui](/results/2027_statistiche_scolastica.pdf); mentre l'elenco dei partecipanti e dei loro punteggi sarà disponibile dopo il termine delle iscrizioni.
 È possibile consultare i quesiti e le soluzioni della gara scolastica al link <https://training.olinfo.it/scolastiche>.
 
 ### Criteri di ammissione alla Selezione Territoriale in programma martedì 13 aprile 2027
